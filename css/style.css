@@ -32,8 +32,10 @@
   --warn-soft: var(--tan);
   --bad: var(--red);
   --bad-soft: #ffffff;
-  --term: var(--csu-green);
-  --term-fg: #ffffff;
+  --term: #000000;
+  --term-fg: #33ff33;
+  --term-green-bright: #7dff7d;
+  --term-green-dim: #2fae2f;
   --code-bg: #000000;
   --code-fg: #ffffff;
   --font-display: "Bodoni Moda", "Minion Pro", Georgia, serif;
@@ -173,7 +175,7 @@ pre.code { background: var(--code-bg); color: var(--code-fg); padding: 10px 12px
 .err { background: #fff; color: #000; border: 1px solid var(--gray); border-left: 6px solid var(--red); border-radius: 8px; padding: 10px 12px; display: grid; gap: 4px; }
 .err b { color: #000; }
 .err p { color: #000; }
-.stdout pre { background: var(--bg); padding: 8px 10px; border-radius: 6px; margin: 4px 0 0; font-size: 0.82rem; max-height: 220px; overflow: auto; }
+.stdout pre { background: var(--term); color: var(--term-fg); padding: 8px 10px; border-radius: 6px; margin: 4px 0 0; font-size: 0.82rem; max-height: 220px; overflow: auto; }
 .results:empty { display: none; }
 .checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .checks li { display: grid; grid-template-columns: 22px 1fr; gap: 6px; align-items: start; padding: 6px 10px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); font-size: 0.9rem; }
