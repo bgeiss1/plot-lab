@@ -242,7 +242,7 @@ def has_grid(i=0):
 
 
 def color_of(artist):
-    """The colour of a line, scatter or bar as an (r, g, b) tuple, rounded."""
+    """The color of a line, scatter or bar as an (r, g, b) tuple, rounded."""
     from matplotlib.colors import to_rgb
     if hasattr(artist, 'get_color') and not isinstance(artist, PathCollection):
         c = artist.get_color()
@@ -341,7 +341,7 @@ FRIENDLY = [
     ('could not convert string to float', 'Some rows are not numbers. A header row needs skiprows=1, and an .xvg file needs comments=["#", "@"].'),
     ('too many indices for array', 'The array has fewer columns than you asked for. Print data.shape to see its size.'),
     ("'float' object cannot be interpreted as an integer", 'Something here only takes whole numbers. For steps like 0.25, use np.arange instead of range.'),
-    ("'Axes' object has no attribute", 'That name does not exist on this object. On an Axes the labelling calls start with set_, as in ax.set_xlabel.'),
+    ("'Axes' object has no attribute", 'That name does not exist on this object. On an Axes the labeling calls start with set_, as in ax.set_xlabel.'),
     ('unexpected indent', 'A line starts with spaces it should not have. Line it up with the lines around it.'),
     ('invalid syntax', 'Python could not read this line. Look for a missing bracket, quote or comma, often on the line before.'),
     ('unterminated string', 'A quote was opened and never closed.'),
@@ -398,7 +398,7 @@ def run(code, check=None, dpi=90, render=True):
     if render:
         try:
             figures = _render(dpi)
-        except Exception as e:  # e.g. a bad colour only fails when drawn
+        except Exception as e:  # e.g. a bad color only fails when drawn
             if error is None:
                 error = _error_info(e)
     results, checked = [], False
